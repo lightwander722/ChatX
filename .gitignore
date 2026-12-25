@@ -1,0 +1,16 @@
+.build/
+dist/
+.DS_Store
+*.xcuserstate
+artifacts/
+.swiftpm/
+.env
+.env.*
+!.env.example
+providers.json
+settings.json
+conversations.json
+ChatX-providers*.json
+prompts.json
+system-prompt.json
+image-settings.json
